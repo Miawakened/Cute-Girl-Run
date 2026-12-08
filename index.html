@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <title>Cute Girl Run</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div id="game">
+
+    <div class="parallax" id="parallax" aria-hidden="true"></div>
+
+
+
+    <div class="ground"></div>
+
+    <div class="ground ground--segment"></div>
+
+    <div class="dino" id="dino"></div>
+
+
+
+    <div class="hud" id="hud" hidden>
+
+      <div class="score" id="score">Score: 0</div>
+
+      <div class="best-score" id="bestScoreHud">Best: 0</div>
+
+    </div>
+
+
+
+    <div class="start-screen is-visible" id="startScreen">
+
+      <div class="game-over-panel menu-panel">
+
+        <h1 class="menu-title">Cute Girl Run</h1>
+
+        <p class="menu-instructions">
+
+          Jump over ground obstacles and dodge floating stars!<br>
+
+          <strong>Space</strong> or <strong>tap</strong> to jump — touching a star ends the run.
+
+        </p>
+
+        <p class="menu-best">Best Score: <span id="bestScoreStart">0</span></p>
+
+        <button class="reset-button" id="playButton" type="button">Play</button>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="game-over" id="gameOver">
+
+      <div class="game-over-panel">
+
+        <h2 class="game-over-title">
+
+          <span class="title-spark title-spark--left" aria-hidden="true"><i></i><i></i><i></i></span>
+
+          Game Over!
+
+          <span class="title-spark title-spark--right" aria-hidden="true"><i></i><i></i><i></i></span>
+
+        </h2>
+
+        <p class="game-over-score">Your Score: <span id="finalScore"></span></p>
+
+        <p class="game-over-best" id="gameOverBest"></p>
+
+        <button class="reset-button" id="resetButton" type="button">Restart</button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
+
+
